@@ -22,7 +22,7 @@ import LayerSwitcherImage from 'ol-ext/control/LayerSwitcherImage';
 import GeolocationButton from 'ol-ext/control/GeolocationButton';
 import SearchNominatim from 'ol-ext/control/SearchNominatim';
 import DropFile from 'ol-ext/interaction/DropFile';
-import loadGpkg from 'ol-load-geopackage';
+import { loadGpkg } from 'ol-load-geopackage';
 import $ from 'jquery';
 
 const projectName = 'UDDviewer';
@@ -270,7 +270,7 @@ const map = new Map({
       baseLayer: true,
       type: 'base',
       source: new XYZ({
-        url: 'https://{1-4}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}.png',
+        url: 'https://{1-4}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}.png?key=cb1_2pj4_9_2b507d092266b2ed65a5769c',
         attributions:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, &copy; <a href="https://carto.com/attributions">CARTO</a>',
         crossOrigin: 'Anonymous'
       }),
@@ -281,7 +281,7 @@ const map = new Map({
       baseLayer: true,
       type: 'base',
       source: new XYZ({
-        url: 'https://{1-4}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}.png',
+        url: 'https://{1-4}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}.png?key=cb1_2pj4_9_2b507d092266b2ed65a5769c',
         attributions:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, &copy; <a href="https://carto.com/attributions">CARTO</a>',
         crossOrigin: 'Anonymous'
       }),
